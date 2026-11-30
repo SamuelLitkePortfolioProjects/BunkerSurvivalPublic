@@ -1,9 +1,13 @@
+BUNKER SURVIVAL
+
+
 This project is an unfinished game built with Unity and C#, it features survival mechanics, plant growth logic, and a 3D environment. This project taught me more advanced Unity
 concepts, JSON, and working with larger game systems.
 
 Gameplay:
-  the player is intended to survive as long as they can in a small 3D bunker managing power and hunger
 
+   the player is intended to survive as long as they can in a small 3D bunker managing power and hunger
+  
 <img width="1098" height="484" alt="Screenshot 2026-08-12 174733" src="https://github.com/user-attachments/assets/f01d90e0-40e3-40c5-991c-a40e851b2b12" />
 
 <img width="1913" height="995" alt="GameTwo" src="https://github.com/user-attachments/assets/d5bfffe6-295f-41cc-9496-d56a28c8a65b" />
